@@ -2,1031 +2,1031 @@
   "schema": 1,
   "source": "Online AMT output of Kwon et al. (2024)",
   "front_end": "Not included and not run by the benchmark",
-  "timestamp_policy": "Stored MIDI timestamps are preserved; no latency correction or re-timing.",
+  "timestamp_policy": "Acoustic onset times with symmetric 6-frame mel padding applied in offline inference (no look-ahead latency added).",
   "benchmark_fold": "eval",
   "benchmark_data_commit": "03b51262b9bce7993203044fa45c9be9dadebd34",
   "cases": [
     {
       "piece_id": "asap/Fugue_bwv_858/Zhang01M",
       "dataset": "asap",
-      "path": "files/ce84e6853e759080.mid",
-      "sha256": "ce84e6853e759080545b0a9029297cb7e9db32efb3cc7e9439bc444415e1ca5c",
-      "bytes": 6694
+      "path": "files/100f8a516485bf96.mid",
+      "sha256": "100f8a516485bf960fea72b6b10ad750cd6d9cc0e2449669e061b81bbcaef68a",
+      "bytes": 6667
     },
     {
       "piece_id": "asap/Fugue_bwv_862/Song04M",
       "dataset": "asap",
-      "path": "files/ff6fd134643de4af.mid",
-      "sha256": "ff6fd134643de4afa6a64488ea0a44a0ec398485263862e4d7f04ff0ef839853",
-      "bytes": 6548
+      "path": "files/f8e808fba93a86be.mid",
+      "sha256": "f8e808fba93a86be424ad009e813e8024c8e78a6aa33de2d16635523f8cd1b04",
+      "bytes": 6560
     },
     {
       "piece_id": "asap/Fugue_bwv_863/LeeN01M",
       "dataset": "asap",
-      "path": "files/34c49479cf780d3d.mid",
-      "sha256": "34c49479cf780d3d7e4149d578d58fcf5ac3891ae6f36d2af2a76d26c27eeec7",
-      "bytes": 5906
+      "path": "files/29015a9dbd7bc61c.mid",
+      "sha256": "29015a9dbd7bc61c7b5e5195c32bc8a55cfe91d658ef9282e01805e92c8e192e",
+      "bytes": 5902
     },
     {
       "piece_id": "asap/Fugue_bwv_863/TongB01M",
       "dataset": "asap",
-      "path": "files/a1892a3b4b2e30a8.mid",
-      "sha256": "a1892a3b4b2e30a83e2cdcfb906fa69ed81a476df14d5eff16e94cd7ad40e47d",
-      "bytes": 6069
+      "path": "files/85a9945932fc7699.mid",
+      "sha256": "85a9945932fc7699b2874c02716e019443c5099cc6a5de80556cfa1801f5046c",
+      "bytes": 6072
     },
     {
       "piece_id": "asap/Fugue_bwv_873/Lisiecki13M",
       "dataset": "asap",
-      "path": "files/d7838c73964d4692.mid",
-      "sha256": "d7838c73964d4692f8a4e5f679d2cff561005eff7c1151b316fa6200cc01547b",
-      "bytes": 9769
+      "path": "files/6ae3555cba8490d8.mid",
+      "sha256": "6ae3555cba8490d86fffc731d9ae479364ad84237d4e9c92e8916841170c37c3",
+      "bytes": 9783
     },
     {
       "piece_id": "asap/Fugue_bwv_891/Duepree06M",
       "dataset": "asap",
-      "path": "files/b1d8aa971fd0ff92.mid",
-      "sha256": "b1d8aa971fd0ff927904758c7f3f3b5fcdb9555695f917ccf7876fa85a95faaf",
-      "bytes": 12736
+      "path": "files/a5b478adfc56dbb5.mid",
+      "sha256": "a5b478adfc56dbb5f0afdc3547f8f705c825332a27aec6f950f243b39acc4c7a",
+      "bytes": 12738
     },
     {
       "piece_id": "asap/Prelude_bwv_858/VuV01M",
       "dataset": "asap",
-      "path": "files/8f68a0d58850eff4.mid",
-      "sha256": "8f68a0d58850eff4d50214fb008b47f7034de63d202c78ae63b6c55720bf9f90",
-      "bytes": 3576
+      "path": "files/9b4ea1747918ad6f.mid",
+      "sha256": "9b4ea1747918ad6f26050fa733b421bd1fa03809ca4b6d16dee2090036ba2953",
+      "bytes": 3581
     },
     {
       "piece_id": "asap/Prelude_bwv_858/Zhang01M",
       "dataset": "asap",
-      "path": "files/8655ed5d2521392c.mid",
-      "sha256": "8655ed5d2521392cad57e44cae7cb0ca2d2fe73789bc9055bdab83a317a24edf",
-      "bytes": 3833
+      "path": "files/1c950ba69b244b4f.mid",
+      "sha256": "1c950ba69b244b4f47ede8f9176b32a4a0811a93370ee65378bfc179c58ae928",
+      "bytes": 3830
     },
     {
       "piece_id": "asap/Prelude_bwv_863/Shychko01M",
       "dataset": "asap",
-      "path": "files/5a36030fa7ac86c0.mid",
-      "sha256": "5a36030fa7ac86c00a3e6c12e90873985d762c8e96557b453c271b9a8cf8b86e",
-      "bytes": 4340
+      "path": "files/c06ba969a0452a8b.mid",
+      "sha256": "c06ba969a0452a8b17cb45bfc51866f86a5d718bd57abc948f303b7b220b3630",
+      "bytes": 4343
     },
     {
       "piece_id": "asap/Prelude_bwv_863/TongB01M",
       "dataset": "asap",
-      "path": "files/62af842bad2d1687.mid",
-      "sha256": "62af842bad2d16874e023c206bf61fcf8a05926ddb08d145cba140ca0fc1b714",
-      "bytes": 4331
+      "path": "files/10488884e8c15262.mid",
+      "sha256": "10488884e8c15262451b45b475d2ab2e67e21c2eb46fbe019f0403bc123fc616",
+      "bytes": 4329
     },
     {
       "piece_id": "asap/Prelude_bwv_891/BLINOV04M",
       "dataset": "asap",
-      "path": "files/b66316c5c185c44a.mid",
-      "sha256": "b66316c5c185c44a614501ed40c96dc6f02f675c634bc98ca1473c120319038a",
+      "path": "files/27017acd01f894c8.mid",
+      "sha256": "27017acd01f894c8910317b711fcf3b707fd27dadc298744b7515dcad6b2681c",
       "bytes": 8825
     },
     {
       "piece_id": "asap/Piano_Sonatas_12-1/Kleisen05M",
       "dataset": "asap",
-      "path": "files/da05732a53af290d.mid",
-      "sha256": "da05732a53af290d66c201340ef195516133a625ed506ab437daed7d4608cf51",
-      "bytes": 22075
+      "path": "files/6ef53390230ed2c7.mid",
+      "sha256": "6ef53390230ed2c72862835e178068f7a8612bb5d8526af414d078cb899c4d87",
+      "bytes": 22082
     },
     {
       "piece_id": "asap/Piano_Sonatas_16-1/BuiJL02M",
       "dataset": "asap",
-      "path": "files/83c728e50ccf67d8.mid",
-      "sha256": "83c728e50ccf67d824768dba19ed08f36f6b1e2e3b0a370dedf6d03450c3ff0e",
-      "bytes": 22452
+      "path": "files/b1de95712fe3741b.mid",
+      "sha256": "b1de95712fe3741b1468293a6b7962961a7f9d5ac944c3aedcc32168d3a18b63",
+      "bytes": 22438
     },
     {
       "piece_id": "asap/Piano_Sonatas_16-1/Khmara05M",
       "dataset": "asap",
-      "path": "files/f1c9d9d8ac6ff44e.mid",
-      "sha256": "f1c9d9d8ac6ff44eee27f420749d15bde00431ad380b83b4181d77ebd706513f",
-      "bytes": 22608
+      "path": "files/af5799c658f7cd15.mid",
+      "sha256": "af5799c658f7cd15a52e1a6a0863d86b1834cafb2ba4a06c5368f86d14cd6b60",
+      "bytes": 22645
     },
     {
       "piece_id": "asap/Piano_Sonatas_16-1/LeeSH02M",
       "dataset": "asap",
-      "path": "files/dcc1d12f03b87204.mid",
-      "sha256": "dcc1d12f03b87204278c9ed4f0c20b60e83dfe41438a808592ec84e19ddb9f17",
-      "bytes": 23324
+      "path": "files/bdb93d825e14f58a.mid",
+      "sha256": "bdb93d825e14f58a2a4a99d6f4889666f98f9afa2a3bb3a00263c993301f6bdf",
+      "bytes": 23348
     },
     {
       "piece_id": "asap/Piano_Sonatas_16-1/Woo05M",
       "dataset": "asap",
-      "path": "files/09f3414670f61500.mid",
-      "sha256": "09f3414670f615006b2c31e141ff39c40679e25254abcd3f6072e9adccf2afcd",
-      "bytes": 22037
+      "path": "files/5f7f0a9a3dd0d3fa.mid",
+      "sha256": "5f7f0a9a3dd0d3fa4f2bbbc77bf58e06b902fe1e431c6785374a822aa08ae7c6",
+      "bytes": 22076
     },
     {
       "piece_id": "asap/Piano_Sonatas_18-4/ChenGuang06M",
       "dataset": "asap",
-      "path": "files/303b16261fd46b5d.mid",
-      "sha256": "303b16261fd46b5d5c4b886af673bf34bc9819e609d39d68567cc7afb7e15961",
-      "bytes": 24225
+      "path": "files/25843ab48b4deadf.mid",
+      "sha256": "25843ab48b4deadfb009d95e99ba55f480d11da79dbc5ed2d1d3999d8476c57c",
+      "bytes": 24189
     },
     {
       "piece_id": "asap/Piano_Sonatas_18-4/KOLESO06M",
       "dataset": "asap",
-      "path": "files/3852e4c5e81896d6.mid",
-      "sha256": "3852e4c5e81896d61fe919fa2c5e9b7b5008ab0a27baeb676820ae23475bb184",
-      "bytes": 24455
+      "path": "files/347d6fbb7feb57e5.mid",
+      "sha256": "347d6fbb7feb57e57498291ac7c2e4882ca7a271a7d1de5808dd05b3fb5c12f8",
+      "bytes": 24435
     },
     {
       "piece_id": "asap/Piano_Sonatas_3-2/MiyashitaM04M",
       "dataset": "asap",
-      "path": "files/1609382180ddc40c.mid",
-      "sha256": "1609382180ddc40cda40f02cb311b6ecdf4852f12e3eaeb6af2cf7cd5e1baf43",
-      "bytes": 10933
+      "path": "files/34da84f94f9bb95e.mid",
+      "sha256": "34da84f94f9bb95ec664274a6131a5619872e7857c154f066cc2b77ef19f458d",
+      "bytes": 10930
     },
     {
       "piece_id": "asap/Piano_Sonatas_5-1/SunD02M",
       "dataset": "asap",
-      "path": "files/e3c75206932f3fbd.mid",
-      "sha256": "e3c75206932f3fbd276537e4e782b60f2c99dab9a90a6b2db3b5d9aaeafcb746",
+      "path": "files/30f732fc31323aa6.mid",
+      "sha256": "30f732fc31323aa6e3aff943b8c2e4dd963299445b202a4e165056e4ac7cd1b7",
       "bytes": 14891
     },
     {
       "piece_id": "asap/Piano_Sonatas_8-3/Na06M",
       "dataset": "asap",
-      "path": "files/9ebeab55f6a70385.mid",
-      "sha256": "9ebeab55f6a70385d82169d1485580551f180621caf3538869865c588ff0e892",
-      "bytes": 17223
+      "path": "files/d170a6bfb6a42525.mid",
+      "sha256": "d170a6bfb6a4252593e2bcda1932a36464b1bc7cdef940984545834be15f9c37",
+      "bytes": 17252
     },
     {
       "piece_id": "asap/Piano_Sonatas_9-3/Tysman05M",
       "dataset": "asap",
-      "path": "files/c777c193de313454.mid",
-      "sha256": "c777c193de313454efc73767f939cf70370d37e7824ce0ae97f342968e205042",
-      "bytes": 12766
+      "path": "files/013dff730791ead0.mid",
+      "sha256": "013dff730791ead0833edea8a3c63e4d736569c12ad4976d8db788a538af232a",
+      "bytes": 12775
     },
     {
       "piece_id": "asap/Etudes_op_10_12/Bult-ItoS04M",
       "dataset": "asap",
-      "path": "files/8f7417e3121f1b4e.mid",
-      "sha256": "8f7417e3121f1b4e011030c2d271b99dda8349f6ce9b91a99bf93f480bb98d9c",
-      "bytes": 14329
+      "path": "files/e0bb1f4246fcd04e.mid",
+      "sha256": "e0bb1f4246fcd04ecd72219cf53bb45e006b51ebfa85c71ec95a8c02258b6349",
+      "bytes": 14322
     },
     {
       "piece_id": "asap/Etudes_op_10_12/HuNY03M",
       "dataset": "asap",
-      "path": "files/bbbae4d72b341967.mid",
-      "sha256": "bbbae4d72b34196777530adbd5125d3115ba753e85abaf8dbf636fd616c33c2a",
-      "bytes": 14347
+      "path": "files/42196130aabb3d9d.mid",
+      "sha256": "42196130aabb3d9d70aa901a5b0c8a79b2db32c990ed8793297c33d95c33f165",
+      "bytes": 14328
     },
     {
       "piece_id": "asap/Etudes_op_10_12/LuoJ08M",
       "dataset": "asap",
-      "path": "files/26875fdd3e5d9066.mid",
-      "sha256": "26875fdd3e5d90663c5fead4d78359fa9b0c2b2ba5365eb7a448c3c4b518a319",
-      "bytes": 14092
+      "path": "files/ca0a5d60e181c144.mid",
+      "sha256": "ca0a5d60e181c14498396b44ff6a0339ec420165e6defca03c32b7a55ef2a647",
+      "bytes": 14045
     },
     {
       "piece_id": "asap/Etudes_op_10_12/WuuE06M",
       "dataset": "asap",
-      "path": "files/4b272814f141dc70.mid",
-      "sha256": "4b272814f141dc701a53d5efa9a908ecaf7e941b248817e71ffc86c3a8860900",
-      "bytes": 14137
+      "path": "files/434185460b3e7905.mid",
+      "sha256": "434185460b3e79052b5513cbf31c33c02a8bb90fb6f748a9b8397e2dc8296e36",
+      "bytes": 14135
     },
     {
       "piece_id": "asap/Etudes_op_10_12/ZhangYunling02M",
       "dataset": "asap",
-      "path": "files/439c970828662048.mid",
-      "sha256": "439c970828662048c635fe2363b9372eaa33d58bddb4b0f5260bf4399a2f0478",
-      "bytes": 14144
+      "path": "files/7db23a103260209b.mid",
+      "sha256": "7db23a103260209beddc91894f605f29f637aafc9115d3ba928c16de6416ee39",
+      "bytes": 14175
     },
     {
       "piece_id": "asap/Transcendental_Etudes_10/Huang17M",
       "dataset": "asap",
-      "path": "files/252d0e18303efd0f.mid",
-      "sha256": "252d0e18303efd0feae30b91cbbbcec2d1a01d5238226022b06a15fcae7f7646",
-      "bytes": 26556
+      "path": "files/7d6bce4131493879.mid",
+      "sha256": "7d6bce41314938795ef4daf94eb8d8812327ccbeb597793cdc2fa7aaf19a254b",
+      "bytes": 26524
     },
     {
       "piece_id": "asap/Transcendental_Etudes_10/LeungM06M",
       "dataset": "asap",
-      "path": "files/d5fa7c08e6040a55.mid",
-      "sha256": "d5fa7c08e6040a55afeddfd52613d72a2acdc853bfd97fddc23948e9db553763",
-      "bytes": 25798
+      "path": "files/0ea21f6c3e82fb1a.mid",
+      "sha256": "0ea21f6c3e82fb1a3a2e46cd4dbc7478f24e2535128c99277baaf771425c0b63",
+      "bytes": 25831
     },
     {
       "piece_id": "asap/Preludes_op_23_6/Nikiforov14M",
       "dataset": "asap",
-      "path": "files/7905768a58b31e2f.mid",
-      "sha256": "7905768a58b31e2f127beeac4d9bfd7e68cb1ea4842152fd0982ac39f85dcc49",
-      "bytes": 8580
+      "path": "files/7b5d86022a50b217.mid",
+      "sha256": "7b5d86022a50b217e46ea7b2e76449794fc222bc6abf1483a854d78ffdb818e1",
+      "bytes": 8595
     },
     {
       "piece_id": "asap/Toccata/DupreeF13M",
       "dataset": "asap",
-      "path": "files/efa302a856adf704.mid",
-      "sha256": "efa302a856adf704580885abe67bb7a27b539b6d9ae387a877c83d61f88404d0",
-      "bytes": 38990
+      "path": "files/d4abce085fbaa664.mid",
+      "sha256": "d4abce085fbaa664796b02c648b276bed8e60710d9928499f4e4d8cdf9a97ebf",
+      "bytes": 39128
     },
     {
       "piece_id": "asap/Toccata_repeat/WangY07M",
       "dataset": "asap",
-      "path": "files/f6d1ee94922ae7ba.mid",
-      "sha256": "f6d1ee94922ae7ba6df09324d339f9a1f9a81671ef9f0783c803f0abe6012cee",
-      "bytes": 52117
+      "path": "files/983418b0b1fc3393.mid",
+      "sha256": "983418b0b1fc339377a0d9bc1da3c6c0e4a8aa8fa60a4aa0a959876f2cf6bd11",
+      "bytes": 52165
     },
     {
       "piece_id": "batik/kv279_2/kv279_2",
       "dataset": "batik",
-      "path": "files/6130ba4b0af8abd4.mid",
-      "sha256": "6130ba4b0af8abd45a3468a153f2be8cbefa98daf6304a6092e4b537bb108b0c",
-      "bytes": 14272
+      "path": "files/38c077cf0eb77b93.mid",
+      "sha256": "38c077cf0eb77b93e8f50f96dce886835721d32f411e375557fed3752b6a72a4",
+      "bytes": 14247
     },
     {
       "piece_id": "batik/kv280_2/kv280_2",
       "dataset": "batik",
-      "path": "files/42c535a7f169e064.mid",
-      "sha256": "42c535a7f169e06407ef6a091ca1b4479acc0d5df1d38b145cfc6a1e631728bb",
-      "bytes": 9344
+      "path": "files/cecbd264a8725cab.mid",
+      "sha256": "cecbd264a8725cabfe99d641aa2f19dfd9ef97bd7b5c8591254061e7874a76b4",
+      "bytes": 9341
     },
     {
       "piece_id": "batik/kv280_3/kv280_3",
       "dataset": "batik",
-      "path": "files/a4e2dccf4f64841b.mid",
-      "sha256": "a4e2dccf4f64841bfb8476b0aac8bc1035b829f3237865493765fd438ddc5d5d",
-      "bytes": 18166
+      "path": "files/27fe6291a68d41bd.mid",
+      "sha256": "27fe6291a68d41bdf0aad42441a12c3f7990e03341f2efd42b5a2551ad016dd7",
+      "bytes": 18170
     },
     {
       "piece_id": "batik/kv281_1/kv281_1",
       "dataset": "batik",
-      "path": "files/8cddc426e19662de.mid",
-      "sha256": "8cddc426e19662de93d314941847c75f3976a24659bd1839ce55ecc715087135",
-      "bytes": 20045
+      "path": "files/ce1ddcead62db71b.mid",
+      "sha256": "ce1ddcead62db71b78e00cd122f497605742b243fb9fc86eb64875a0df847b89",
+      "bytes": 20071
     },
     {
       "piece_id": "batik/kv281_2/kv281_2",
       "dataset": "batik",
-      "path": "files/0dcf456afcf6a540.mid",
-      "sha256": "0dcf456afcf6a540795b9a10a52b0e02465cb55647ec86959a391fbb0489fe1c",
-      "bytes": 12530
+      "path": "files/77f8cc6496ec5ad2.mid",
+      "sha256": "77f8cc6496ec5ad2a28a8e20491a5794e644a95540f5ed80f787f6f68dd3522e",
+      "bytes": 12491
     },
     {
       "piece_id": "batik/kv281_3/kv281_3",
       "dataset": "batik",
-      "path": "files/fbc7b86d98876eb6.mid",
-      "sha256": "fbc7b86d98876eb6a6d187bdd2171e0ba3b02f3432acf475122b28b502a4f349",
-      "bytes": 18093
+      "path": "files/87e284506d1b72cf.mid",
+      "sha256": "87e284506d1b72cfa9e5ce0ad9b452b8e734a034de3e97483ad9041e7b413701",
+      "bytes": 18128
     },
     {
       "piece_id": "batik/kv282_1/kv282_1",
       "dataset": "batik",
-      "path": "files/622dcd31d15e7796.mid",
-      "sha256": "622dcd31d15e77965d6e07025a9a5ab170f623fcbb7bfbdc675e5b22f9ca46b3",
-      "bytes": 15004
+      "path": "files/24af6d2b11c04d0d.mid",
+      "sha256": "24af6d2b11c04d0d9586b8aa1d2c856b5ddb17f29a4a2e7139d8868f6c479b0f",
+      "bytes": 15028
     },
     {
       "piece_id": "batik/kv282_2/kv282_2",
       "dataset": "batik",
-      "path": "files/0642b97aa00d69ac.mid",
-      "sha256": "0642b97aa00d69ac1d087d87d20ac07cedc2e3b0640510b5bdb901db5439bc69",
-      "bytes": 12947
+      "path": "files/426cbf974ef1a7de.mid",
+      "sha256": "426cbf974ef1a7de89fe49bc10f8b28f469d2fee38ac980ba382c2a6047fcf3c",
+      "bytes": 12959
     },
     {
       "piece_id": "batik/kv283_2/kv283_2",
       "dataset": "batik",
-      "path": "files/6d6aba5e64d87463.mid",
-      "sha256": "6d6aba5e64d8746312961b17f67d4f8a8c22f45d062cb1491528fab4e6ce7e3b",
-      "bytes": 16492
+      "path": "files/0f48e56e1144f055.mid",
+      "sha256": "0f48e56e1144f055f8c51a0f046126027106f4802bed39f7e0959fc775327af1",
+      "bytes": 16497
     },
     {
       "piece_id": "batik/kv284_1/kv284_1",
       "dataset": "batik",
-      "path": "files/bde1629d7fb81629.mid",
-      "sha256": "bde1629d7fb8162910e703af3d756d7f62d7ed7eebcda55d0616c8b73e4d12db",
-      "bytes": 26847
+      "path": "files/123d9c6c477526e8.mid",
+      "sha256": "123d9c6c477526e812ea04de2de4f56281cfa931e9b4ea0cc7a6c219625f8a06",
+      "bytes": 26914
     },
     {
       "piece_id": "batik/kv284_2/kv284_2",
       "dataset": "batik",
-      "path": "files/aab036ebdc070191.mid",
-      "sha256": "aab036ebdc07019112513e387fbb5d14bec05cd57aac09fe389ae84a8c3eb76d",
-      "bytes": 12256
+      "path": "files/34c4aa13b2c042e6.mid",
+      "sha256": "34c4aa13b2c042e6c6f34fc9c90e36bc332509e782c17180e99d9f803bd731d7",
+      "bytes": 12240
     },
     {
       "piece_id": "batik/kv284_3/kv284_3",
       "dataset": "batik",
-      "path": "files/4d415247f313da25.mid",
-      "sha256": "4d415247f313da252ab98b7ecf7813d62a5dcaadd449402d469162de9914b093",
-      "bytes": 57157
+      "path": "files/ced57a2e1f7fd2cf.mid",
+      "sha256": "ced57a2e1f7fd2cf8a19a51deff6ce8f74928f605ac7cd8488c3cee3ebbfc842",
+      "bytes": 57251
     },
     {
       "piece_id": "batik/kv330_1/kv330_1",
       "dataset": "batik",
-      "path": "files/1d84e5435d6f76d6.mid",
-      "sha256": "1d84e5435d6f76d6278ae3a2cada7b48e835077701ba7a44f161b2c8f6b54871",
-      "bytes": 24359
+      "path": "files/beb044103c6ff499.mid",
+      "sha256": "beb044103c6ff499c1a98eba1ed5eab895115be8619f0b6047fa8960c6d9478a",
+      "bytes": 24374
     },
     {
       "piece_id": "batik/kv330_2/kv330_2",
       "dataset": "batik",
-      "path": "files/df75f656d28a10bb.mid",
-      "sha256": "df75f656d28a10bbe14db1759142d0282127d5860283699c63ae011ab8031cd1",
-      "bytes": 10933
+      "path": "files/74b1ae9635251dc9.mid",
+      "sha256": "74b1ae9635251dc91a3f187953eb07fc2b5de2e9dd1dc8c5ac54e20283dc63ee",
+      "bytes": 10938
     },
     {
       "piece_id": "batik/kv330_3/kv330_3",
       "dataset": "batik",
-      "path": "files/96758ec7f8f5aa0c.mid",
-      "sha256": "96758ec7f8f5aa0c07d40add75a11a1f2358b8965dc8ef85d176c48a24b8f8cf",
-      "bytes": 22629
+      "path": "files/406e1f0f4b114e20.mid",
+      "sha256": "406e1f0f4b114e20257d54c311d01c56005f9c050149276390e701c01a81147f",
+      "bytes": 22603
     },
     {
       "piece_id": "batik/kv331_1/kv331_1",
       "dataset": "batik",
-      "path": "files/19044cd8c1ecbc15.mid",
-      "sha256": "19044cd8c1ecbc157b95e1b941be4ce8757cce1cf96e1bf0d4a629e52d343838",
-      "bytes": 45175
+      "path": "files/1ddf7c4c63d02dcb.mid",
+      "sha256": "1ddf7c4c63d02dcb46c9ad29740a083becb22ea7e2d577041ec63cb36202a0e7",
+      "bytes": 45131
     },
     {
       "piece_id": "batik/kv331_2/kv331_2",
       "dataset": "batik",
-      "path": "files/ce3bfd119df2ba93.mid",
-      "sha256": "ce3bfd119df2ba93d9882dabdffdaf42cc03c07c707da6f75e728b2a37999294",
-      "bytes": 19682
+      "path": "files/3fb0683c0a6153c7.mid",
+      "sha256": "3fb0683c0a6153c7588cddbccfd59835d159978c7531b68120a38b991a27b7d7",
+      "bytes": 19713
     },
     {
       "piece_id": "batik/kv331_3/kv331_3",
       "dataset": "batik",
-      "path": "files/aef235b7f6482dfd.mid",
-      "sha256": "aef235b7f6482dfd4a9e8577f4de950e5648958f8ea767f8f87b6a62408be6f8",
-      "bytes": 19746
+      "path": "files/4bfac7a3c07fdd9b.mid",
+      "sha256": "4bfac7a3c07fdd9b533671e2fad2c5386b537d69b353ec2e77d2e581600ea082",
+      "bytes": 19740
     },
     {
       "piece_id": "batik/kv332_1/kv332_1",
       "dataset": "batik",
-      "path": "files/40270424bffb06c5.mid",
-      "sha256": "40270424bffb06c54505e1e2e16074e74d9cb0d8d0bfbfdef0d6224a1a396f75",
-      "bytes": 25328
+      "path": "files/2d1ac188ea18a399.mid",
+      "sha256": "2d1ac188ea18a399e33a91b1ca03514e22523f788936c04a90c2c4ef0a4d73b8",
+      "bytes": 25354
     },
     {
       "piece_id": "batik/kv332_2/kv332_2",
       "dataset": "batik",
-      "path": "files/b24a48b6f17e06ec.mid",
-      "sha256": "b24a48b6f17e06ecde00d035fe5b12158e13e0585ae1605321ecb440b7703f68",
-      "bytes": 10500
+      "path": "files/bbbc53ba4c28f995.mid",
+      "sha256": "bbbc53ba4c28f995b401791aebdf0dec9f84f5432202645c7db82c44cdbe2f5d",
+      "bytes": 10563
     },
     {
       "piece_id": "batik/kv332_3/kv332_3",
       "dataset": "batik",
-      "path": "files/4ad7f4ff93232e97.mid",
-      "sha256": "4ad7f4ff93232e9714bd6c6bccf8d6afdb73d0e1deffad3cc7ca9731761e375b",
-      "bytes": 29267
+      "path": "files/97c90dda25cbff32.mid",
+      "sha256": "97c90dda25cbff324afba7f02ed722209400655cf26ff4f97774016ea5b7ed4f",
+      "bytes": 29200
     },
     {
       "piece_id": "batik/kv333_1/kv333_1",
       "dataset": "batik",
-      "path": "files/813d046216d028fc.mid",
-      "sha256": "813d046216d028fc42a08a5f5470ba43416f86046bf7dc3af9af81d332b59ec1",
-      "bytes": 28796
+      "path": "files/56911d2c60a112a7.mid",
+      "sha256": "56911d2c60a112a78090c0846108979e7fcb01c5422d17a659d2aa83235fcaee",
+      "bytes": 28829
     },
     {
       "piece_id": "batik/kv333_2/kv333_2",
       "dataset": "batik",
-      "path": "files/0e9547d4c1e1bf33.mid",
-      "sha256": "0e9547d4c1e1bf33369e2b9449e6416649221599ed566efaa2f2adfda23f03b5",
-      "bytes": 14800
+      "path": "files/51e7b8be19ff3280.mid",
+      "sha256": "51e7b8be19ff32803f49a53222f3ec0f081eb8814babd9deb26659bfcddead28",
+      "bytes": 14804
     },
     {
       "piece_id": "batik/kv333_3/kv333_3",
       "dataset": "batik",
-      "path": "files/bf6e5c4d1f3d44e1.mid",
-      "sha256": "bf6e5c4d1f3d44e16f80b8e04bc97df916c679f2f4e2c197cf88303da20c13e3",
-      "bytes": 23689
+      "path": "files/23570618347b5881.mid",
+      "sha256": "23570618347b588186fd327f3ca81e40c8b0fdd1b3483a3e19dfb0010b163989",
+      "bytes": 23684
     },
     {
       "piece_id": "batik/kv457_1/kv457_1",
       "dataset": "batik",
-      "path": "files/75d2fd55d5e7c2ec.mid",
-      "sha256": "75d2fd55d5e7c2ec28307896b0ebe8a47fe475cce9be517de55a108f474e0454",
-      "bytes": 22479
+      "path": "files/59938001aa758a2b.mid",
+      "sha256": "59938001aa758a2b95a5524df42c3e811c30b38526fcf41fa11c89eae87d0a15",
+      "bytes": 22441
     },
     {
       "piece_id": "batik/kv457_2/kv457_2",
       "dataset": "batik",
-      "path": "files/91d1be0ab39fa090.mid",
-      "sha256": "91d1be0ab39fa09081d60f35e05d610e64ab3ebba71224edc4d9c29b44d64311",
-      "bytes": 15367
+      "path": "files/967cf9df90f487de.mid",
+      "sha256": "967cf9df90f487dec85d1e0c2edc7b331a9aa2fa945135b8538c0b39675ffd83",
+      "bytes": 15381
     },
     {
       "piece_id": "batik/kv457_3/kv457_3",
       "dataset": "batik",
-      "path": "files/c2cb6e4041ce68b0.mid",
-      "sha256": "c2cb6e4041ce68b087f218e2f11fd628282898c87cbcdab3c9b3c64df9b492b0",
-      "bytes": 15828
+      "path": "files/cf3d18d8806932f3.mid",
+      "sha256": "cf3d18d8806932f3f03d0d5b00960dedc81b7ff7e6372eeff504e8c9c18c5e85",
+      "bytes": 15833
     },
     {
       "piece_id": "batik/kv533_1/kv533_1",
       "dataset": "batik",
-      "path": "files/15a01dd3cf4536c1.mid",
-      "sha256": "15a01dd3cf4536c14016ebdafd534d7aed972ac6d16bf49ae73a7782057c06ed",
-      "bytes": 32802
+      "path": "files/c812b5c2726850df.mid",
+      "sha256": "c812b5c2726850dfbab8b2b89ebf5ceda8efd77b3cbf82a4c66a611f9ffc5916",
+      "bytes": 32785
     },
     {
       "piece_id": "batik/kv533_2/kv533_2",
       "dataset": "batik",
-      "path": "files/dd17273b546da16f.mid",
-      "sha256": "dd17273b546da16f81345db49f891344ee56e97f720ee17f44272c9c0fc14484",
-      "bytes": 12323
+      "path": "files/331ab7263dee2d41.mid",
+      "sha256": "331ab7263dee2d4122bb90c6776a393b35aad9bf66c50224af79a43fd07e11ba",
+      "bytes": 12295
     },
     {
       "piece_id": "batik/kv533_3/kv533_3",
       "dataset": "batik",
-      "path": "files/0da6d2068bf76173.mid",
-      "sha256": "0da6d2068bf76173351d8db97f2da3c95a11cb76e099655154a234e76918c56b",
-      "bytes": 20425
+      "path": "files/9e9755e5eb4c3196.mid",
+      "sha256": "9e9755e5eb4c3196c91df5a026cdcb1aaf94081339b64b122e42b69478b8ddc4",
+      "bytes": 20407
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p01",
       "dataset": "vienna",
-      "path": "files/d0dedf98e016f04f.mid",
-      "sha256": "d0dedf98e016f04f2121828286cf99f55d891dc089195b4b28d79734f48831ee",
-      "bytes": 3596
+      "path": "files/a4db30f54c7b2cef.mid",
+      "sha256": "a4db30f54c7b2cef2ec91bd183bcf0401205f67205eb0da89d51bc514950bab9",
+      "bytes": 3616
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p02",
       "dataset": "vienna",
-      "path": "files/a493a7f20e666b42.mid",
-      "sha256": "a493a7f20e666b42feb42868b325f9e8e57525c7467d122635b11009853b90d1",
-      "bytes": 3485
+      "path": "files/307578b638735122.mid",
+      "sha256": "307578b6387351220c3672eab28d001320f18a426e7c94ebbb51bf3cc1464ae5",
+      "bytes": 3531
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p03",
       "dataset": "vienna",
-      "path": "files/8748e12409608be3.mid",
-      "sha256": "8748e12409608be3dc67c095e11ebec55622f25e8c285bcf4ba4998f3bdc010b",
-      "bytes": 3595
+      "path": "files/896038027c9dba13.mid",
+      "sha256": "896038027c9dba13b64a4f107855ea161e89a75fe09eb2eaf67ac76111b1529c",
+      "bytes": 3604
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p04",
       "dataset": "vienna",
-      "path": "files/5f7947f7d6332183.mid",
-      "sha256": "5f7947f7d6332183b1e5bd09438d6b3ee253766635048772546a9affcc9bda83",
-      "bytes": 3589
+      "path": "files/08d58536f48bebee.mid",
+      "sha256": "08d58536f48bebee9041c4a46ebf36068381607542d1158dba22f1a257f7fd0f",
+      "bytes": 3604
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p05",
       "dataset": "vienna",
-      "path": "files/2cf20bc4384ed0fa.mid",
-      "sha256": "2cf20bc4384ed0fa6127da2eca9cb873f4c766ea1dd2679c108e6a2d5fcc04a8",
-      "bytes": 3401
+      "path": "files/8fe5f50a204db03e.mid",
+      "sha256": "8fe5f50a204db03ecfe1ab54f81cb6b4d2a6a6c0fd884bfd389d0850ed317a0d",
+      "bytes": 3411
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p06",
       "dataset": "vienna",
-      "path": "files/fbb2e8440fbef3eb.mid",
-      "sha256": "fbb2e8440fbef3eb680132c5f431739c0aec2a5bf65ccd8a08eb96a776fc4c35",
-      "bytes": 3501
+      "path": "files/06ab1ca279bad50d.mid",
+      "sha256": "06ab1ca279bad50d43ff45a6ff18887f7fb3be689b9822a8f7407a47dbb8ddda",
+      "bytes": 3538
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p08",
       "dataset": "vienna",
-      "path": "files/4d399484b4a30c4e.mid",
-      "sha256": "4d399484b4a30c4e025ef888a87dd7da42bfac9f1b0447b58366271d49eb9ce3",
-      "bytes": 3417
+      "path": "files/f4dcd40bf3f89b31.mid",
+      "sha256": "f4dcd40bf3f89b31faa897dbd22f72a81bd72b6f6516be626989198ffb5ba157",
+      "bytes": 3401
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p09",
       "dataset": "vienna",
-      "path": "files/ba28d5314e34f415.mid",
-      "sha256": "ba28d5314e34f415e5e888e9c794ec532caa2a8801df7616addfe50028e07006",
-      "bytes": 3434
+      "path": "files/307e4db0cd482982.mid",
+      "sha256": "307e4db0cd4829823da88a69632b1d0c61872bce0198014851d6ceb3615d07cc",
+      "bytes": 3454
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p10",
       "dataset": "vienna",
-      "path": "files/1066ba966505e5e2.mid",
-      "sha256": "1066ba966505e5e2fcae7d902d35d4df188a21a4c652e9b1104fb356343349d5",
-      "bytes": 3529
+      "path": "files/37534e5baa589105.mid",
+      "sha256": "37534e5baa589105b2d266ae4b00e5505a008510547155f721d8bf457b61b1e1",
+      "bytes": 3541
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p11",
       "dataset": "vienna",
-      "path": "files/8ec423a8e63f2143.mid",
-      "sha256": "8ec423a8e63f21430f7fbab689208c836eb9e7ec522b601dc505ca3bbb9a6d75",
-      "bytes": 3635
+      "path": "files/5488d470063ae344.mid",
+      "sha256": "5488d470063ae3446d3724373656738e74a6379f4889bb08d788ec069b9f5932",
+      "bytes": 3720
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p12",
       "dataset": "vienna",
-      "path": "files/a7682fbbe31f05a0.mid",
-      "sha256": "a7682fbbe31f05a026f6d67b65e5cd82fddf7aa026c30161f58b3fc7e068bcbd",
-      "bytes": 3580
+      "path": "files/60534de81b39ab2e.mid",
+      "sha256": "60534de81b39ab2e9d2c2a87762144902e2a37239f081005377a47c8e0ddc29b",
+      "bytes": 3550
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p13",
       "dataset": "vienna",
-      "path": "files/881533189c31c774.mid",
-      "sha256": "881533189c31c774f0fcb48234214ba2048a8a674fe1a9a876d670478d51f127",
-      "bytes": 3420
+      "path": "files/ab8e938f3031bfa4.mid",
+      "sha256": "ab8e938f3031bfa415d8dd58922907159528f07538e270c47062aaffef0d5656",
+      "bytes": 3426
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p14",
       "dataset": "vienna",
-      "path": "files/734b2cd0651067c3.mid",
-      "sha256": "734b2cd0651067c3af63f0cad630c2414006909ad069f7df99dae3c3e949417a",
-      "bytes": 3450
+      "path": "files/b524eefd81e8bdeb.mid",
+      "sha256": "b524eefd81e8bdeb4d4bd0eeb53e6d6f6f6b23de4f896e3d99f107dda6d18e41",
+      "bytes": 3464
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p15",
       "dataset": "vienna",
-      "path": "files/27af1d168b8586a0.mid",
-      "sha256": "27af1d168b8586a0a8e5a2ec3fe0ebe5a1ccc7e18c2ad1577d863c2baf77fb64",
-      "bytes": 3675
+      "path": "files/c174153dd11453b8.mid",
+      "sha256": "c174153dd11453b8aff2898bddc84ca78d47aaff4bb216bddfe8f51b60c5b0f0",
+      "bytes": 3687
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p16",
       "dataset": "vienna",
-      "path": "files/2a4b249b5e55feb0.mid",
-      "sha256": "2a4b249b5e55feb040f28bf078ec07178fade504ae319a407703cdc0e9003289",
-      "bytes": 3544
+      "path": "files/d1e1a3dd5ab90a0d.mid",
+      "sha256": "d1e1a3dd5ab90a0d1f4685b9e09057d7e02785f8697f1f3e693a11d74738d516",
+      "bytes": 3618
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p17",
       "dataset": "vienna",
-      "path": "files/a821486ca5be2396.mid",
-      "sha256": "a821486ca5be2396a4111deab883eea91d281aa36403dba7244ff96cde4090f7",
-      "bytes": 3543
+      "path": "files/3c5d4e3ad8fcebbf.mid",
+      "sha256": "3c5d4e3ad8fcebbfca1eb7e8ead879e036f39d4c980b77f83ce88c63b90641db",
+      "bytes": 3580
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p18",
       "dataset": "vienna",
-      "path": "files/13e7236c6d16c618.mid",
-      "sha256": "13e7236c6d16c618e64ee152f7d5a85ae4ab206c90e81601538958b15399ab4b",
-      "bytes": 3443
+      "path": "files/955b7d95519ea4d8.mid",
+      "sha256": "955b7d95519ea4d878851aef8dedede0c55fb2504261d401e4685b91097c2761",
+      "bytes": 3504
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p19",
       "dataset": "vienna",
-      "path": "files/81dd5e434ac5ab63.mid",
-      "sha256": "81dd5e434ac5ab63a2760d448e4f84a1f1009c879ae90096097beac2200224f9",
-      "bytes": 3540
+      "path": "files/7bad6b2e14c98a8d.mid",
+      "sha256": "7bad6b2e14c98a8db7fcc18213b5261038af8f2f994bcd6b70797c5034f0bb30",
+      "bytes": 3569
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p20",
       "dataset": "vienna",
-      "path": "files/03bd1882fbcd7980.mid",
-      "sha256": "03bd1882fbcd798069fabed6cb1bdc8f637f911a88b21a187e3144c90e1129e4",
-      "bytes": 3644
+      "path": "files/947cf6d7328114a7.mid",
+      "sha256": "947cf6d7328114a707fbad0c1924734f487ebbf79f53a5fd0f384000c561f0fd",
+      "bytes": 3699
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p21",
       "dataset": "vienna",
-      "path": "files/0b76e91cdc24c674.mid",
-      "sha256": "0b76e91cdc24c674fcadc19b3b5ce66214a93b65fd84d97561f0a6c33194384a",
-      "bytes": 3528
+      "path": "files/36b7b44bb92ef1ef.mid",
+      "sha256": "36b7b44bb92ef1ef826accb9673cecfe633d6374b81aea3051f1c33b6dd9fdd5",
+      "bytes": 3518
     },
     {
       "piece_id": "vienna/Chopin_op10_no3/Chopin_op10_no3_p22",
       "dataset": "vienna",
-      "path": "files/2311761076e9e49c.mid",
-      "sha256": "2311761076e9e49cf9d066be55d843228cc2ead2088fda553a6dcdf47b7c92bf",
-      "bytes": 3431
+      "path": "files/ee0868e7f3a62007.mid",
+      "sha256": "ee0868e7f3a62007a16ad20d657a54e3a1eb4eb7e4dfbea47150b3919a69623e",
+      "bytes": 3457
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p01",
       "dataset": "vienna",
-      "path": "files/afc71baeb70b428d.mid",
-      "sha256": "afc71baeb70b428dbecc7f58c9cb105663103a68e3763bee802dea1da0f8673e",
-      "bytes": 5718
+      "path": "files/84c1891dcd69bad4.mid",
+      "sha256": "84c1891dcd69bad4843f5775cecc02f50822ee0159798d10a21efc33a4330d61",
+      "bytes": 5773
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p02",
       "dataset": "vienna",
-      "path": "files/dd293a263f2d131c.mid",
-      "sha256": "dd293a263f2d131cd1f2909675beeee14870cdd95c455fe948358f4019aef02a",
-      "bytes": 5664
+      "path": "files/cba0c74f266b427a.mid",
+      "sha256": "cba0c74f266b427a23edf24b8bdfb8c8d9f71be98ec731cabeac6f46a31c374b",
+      "bytes": 5661
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p03",
       "dataset": "vienna",
-      "path": "files/63af4de8a87910d4.mid",
-      "sha256": "63af4de8a87910d48691c25f8540f724b95942ed3856226a0d159b41e3648618",
-      "bytes": 6158
+      "path": "files/1efdacb7b9188dfe.mid",
+      "sha256": "1efdacb7b9188dfef6f0ecd8a1a4a26979970a86e6414fa045241be2dc32991b",
+      "bytes": 6040
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p04",
       "dataset": "vienna",
-      "path": "files/a03a4c9d690d10d9.mid",
-      "sha256": "a03a4c9d690d10d97c1de156104066cc36b0fd553f47ee1702f4d21a03590224",
-      "bytes": 5837
+      "path": "files/b7db37ab91903ff4.mid",
+      "sha256": "b7db37ab91903ff429e3200aaee32dfd0148198ebe3391f489ef82a38955e489",
+      "bytes": 5844
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p05",
       "dataset": "vienna",
-      "path": "files/883516fcadd2bfe9.mid",
-      "sha256": "883516fcadd2bfe9bb2072018a7a1189f5dc4bfb84d73b244f101e54d9b2ed6d",
-      "bytes": 5511
+      "path": "files/44142627aebb9950.mid",
+      "sha256": "44142627aebb99505b2d2dbfdb027c10cfc798d247dc506e635963a950b1ef10",
+      "bytes": 5542
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p06",
       "dataset": "vienna",
-      "path": "files/3061dfb94426ca68.mid",
-      "sha256": "3061dfb94426ca68cd6e0bb6c53708de36d95b9d58a76a5b03dd032f33e8f6c8",
-      "bytes": 5807
+      "path": "files/ddb3a6d4375bd175.mid",
+      "sha256": "ddb3a6d4375bd17541b1a61e520b0b91e07ce0dac1422aa8393a7536694d2b30",
+      "bytes": 5790
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p07",
       "dataset": "vienna",
-      "path": "files/ca83de5b2bf58163.mid",
-      "sha256": "ca83de5b2bf581635c20558d88ced2e173ab8445d0ca66d7a9c671d77ebde9c2",
-      "bytes": 5767
+      "path": "files/988bb2f1ba575411.mid",
+      "sha256": "988bb2f1ba57541192a186fd0e50d0cac70b6268db0528535eacf3633065e0a3",
+      "bytes": 5786
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p08",
       "dataset": "vienna",
-      "path": "files/2b7134a961f35a29.mid",
-      "sha256": "2b7134a961f35a2942504378eaf57db4168fe659f071a378d2fd826c0eeffa94",
-      "bytes": 5699
+      "path": "files/a70863131f090ddd.mid",
+      "sha256": "a70863131f090dddbd7bb05560efb5da8b8c966c68924cf7c3d6b877b6a27e8c",
+      "bytes": 5613
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p09",
       "dataset": "vienna",
-      "path": "files/c390efb4d0a1bfdc.mid",
-      "sha256": "c390efb4d0a1bfdc2979864e4cd8e2ba8d456125bc2e6f16635cf63340979a79",
-      "bytes": 5683
+      "path": "files/1654ed5358b2dcd7.mid",
+      "sha256": "1654ed5358b2dcd72dc6bca50eb58001609e0995244a9736e0f69e9a885bc401",
+      "bytes": 5663
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p10",
       "dataset": "vienna",
-      "path": "files/d5826ddccf4ad974.mid",
-      "sha256": "d5826ddccf4ad9748206fa10d24abf88d56f81fc8f8c9581182697d70fc51c58",
-      "bytes": 5669
+      "path": "files/495296ac4678f99f.mid",
+      "sha256": "495296ac4678f99fe8674b7a7acfd80695ae4fdb799b1aaca1e4b69775f236d2",
+      "bytes": 5687
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p11",
       "dataset": "vienna",
-      "path": "files/cf68c74fa49ff9ba.mid",
-      "sha256": "cf68c74fa49ff9ba12d4cbd1b25666d2a590f549b2f53898708ae5b070352b73",
-      "bytes": 6190
+      "path": "files/e15fa5963622a6a5.mid",
+      "sha256": "e15fa5963622a6a5de915ed71e05465c1c60656e98b1145706f03f251a44e2c9",
+      "bytes": 6081
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p12",
       "dataset": "vienna",
-      "path": "files/722c5ef1c7b7c4e6.mid",
-      "sha256": "722c5ef1c7b7c4e6e6d95c42979785c867e11c503170af9e487c4227d74ab7ed",
-      "bytes": 5799
+      "path": "files/40a0ad9c19d719d2.mid",
+      "sha256": "40a0ad9c19d719d2cd8e5d3fa8a536e95c5867155ac4c0b93df4b3d054f9e9d0",
+      "bytes": 5855
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p13",
       "dataset": "vienna",
-      "path": "files/9bfb57bd032c18b1.mid",
-      "sha256": "9bfb57bd032c18b15f89b083562b401b9f89a16191449d357d1342046709c2bf",
-      "bytes": 6047
+      "path": "files/e6353bf15d8d86a3.mid",
+      "sha256": "e6353bf15d8d86a3ef9b593c6bb46f8318fd3ca0a49dd66df64d20cfc1cba055",
+      "bytes": 5998
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p14",
       "dataset": "vienna",
-      "path": "files/a81dc7c39577edde.mid",
-      "sha256": "a81dc7c39577edde17dd53758ec75f276fc05eb858f61d723b8d26ee362b151c",
-      "bytes": 5928
+      "path": "files/a305a8a2e84248ce.mid",
+      "sha256": "a305a8a2e84248ceac9f24f939bd55654a5997394e960185455a25411ea76d8e",
+      "bytes": 5972
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p15",
       "dataset": "vienna",
-      "path": "files/ff03f18106376898.mid",
-      "sha256": "ff03f18106376898ebc65d27a4ad239e5441dbb02a59919085150eed2d3a00ec",
-      "bytes": 5876
+      "path": "files/4d1caf31b8dcc9a0.mid",
+      "sha256": "4d1caf31b8dcc9a096685c7586334c9705d5cb181ea1470cb675b22ed0c1be69",
+      "bytes": 5857
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p16",
       "dataset": "vienna",
-      "path": "files/9f012b12d064e7f1.mid",
-      "sha256": "9f012b12d064e7f15b8980f55c3f804a043c0316da15bf2716bf5944325caf8d",
-      "bytes": 5604
+      "path": "files/314635074f0b7a1f.mid",
+      "sha256": "314635074f0b7a1fe8e437267daf8c8eed8f07a10e1e574cad5810577006b8d4",
+      "bytes": 5636
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p17",
       "dataset": "vienna",
-      "path": "files/b4b64059b6926e5e.mid",
-      "sha256": "b4b64059b6926e5ebf73dc0c772fa489aa18a011e4efbb9a1d369632d74bae16",
-      "bytes": 5907
+      "path": "files/bef83729ea7c7704.mid",
+      "sha256": "bef83729ea7c7704c68c9b75f91907c79ed45ad99b863ae0a4b762a41355d62b",
+      "bytes": 5966
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p18",
       "dataset": "vienna",
-      "path": "files/1919288476cf8572.mid",
-      "sha256": "1919288476cf85728fe6f39b2c72ac9bed9fd1b6c681522c70e3e43ca8bbca51",
-      "bytes": 5573
+      "path": "files/a182ede436659d7f.mid",
+      "sha256": "a182ede436659d7f9557654d1c07d0f8fa230b4556a1481eabca51ab601d7019",
+      "bytes": 5593
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p19",
       "dataset": "vienna",
-      "path": "files/4c01fa7da6d3afd7.mid",
-      "sha256": "4c01fa7da6d3afd7563895c0ed379e14dba95f51b64136ce13e1b6d530b95ee3",
-      "bytes": 5793
+      "path": "files/6ccfcaecb52fc25b.mid",
+      "sha256": "6ccfcaecb52fc25b0cddc69b06053e204a3258d6a60e26a405f0bb7adf826015",
+      "bytes": 5796
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p21",
       "dataset": "vienna",
-      "path": "files/e5a427a89b3ea7de.mid",
-      "sha256": "e5a427a89b3ea7de8a4e5c4bb44571cbc87740efcad855716e1ca44ee044ae4f",
-      "bytes": 5866
+      "path": "files/584ed4af78a13407.mid",
+      "sha256": "584ed4af78a13407a526b4182d24b068f348c920d5da7d3df78ac653e7762da0",
+      "bytes": 5882
     },
     {
       "piece_id": "vienna/Chopin_op38/Chopin_op38_p22",
       "dataset": "vienna",
-      "path": "files/e80b0b51b1722d23.mid",
-      "sha256": "e80b0b51b1722d2396aae6f21ea00e5945401a4d3b5a947051322dc44928e173",
-      "bytes": 5668
+      "path": "files/0c06c8c60ac389f6.mid",
+      "sha256": "0c06c8c60ac389f67d14f713b7d1a2b905fa2a648c5b02e8d8bc93c60fa7b392",
+      "bytes": 5735
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p01",
       "dataset": "vienna",
-      "path": "files/dea321314fffca8e.mid",
-      "sha256": "dea321314fffca8e13a4fcad300ef7be909225098216c8ab6f0ad23895bcb05f",
-      "bytes": 3597
+      "path": "files/5f8996a184f726b7.mid",
+      "sha256": "5f8996a184f726b7afebe59d860a8b600efd7d72c06bf8c2620e707d539f5f1a",
+      "bytes": 3596
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p02",
       "dataset": "vienna",
-      "path": "files/fe8c453c2fefa6bd.mid",
-      "sha256": "fe8c453c2fefa6bd5e03d9fdb4cc8aa3235b5b04fc6671b48dd148b886bcd392",
-      "bytes": 3530
+      "path": "files/00b459412e087504.mid",
+      "sha256": "00b459412e087504131be9a7f4157450605d91d92f499ac5c91ff10ae73935c9",
+      "bytes": 3535
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p03",
       "dataset": "vienna",
-      "path": "files/8b2b6bb0088c9e77.mid",
-      "sha256": "8b2b6bb0088c9e77412a61e322e125b81a8f159dd78e5944aaec5febf622163a",
-      "bytes": 3622
+      "path": "files/85d48540f0811b94.mid",
+      "sha256": "85d48540f0811b94f62974562ea98587bff421382830e9d8f99169230b871541",
+      "bytes": 3590
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p04",
       "dataset": "vienna",
-      "path": "files/9ce23f3eb5d15e64.mid",
-      "sha256": "9ce23f3eb5d15e646c756d4ddfbe7d025bfa872794062c3615204a807e22a893",
-      "bytes": 3644
+      "path": "files/7f903bdec66bcef5.mid",
+      "sha256": "7f903bdec66bcef572be017545defae376565d926ce64f3040e6a67469282071",
+      "bytes": 3684
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p05",
       "dataset": "vienna",
-      "path": "files/67dab42f042758df.mid",
-      "sha256": "67dab42f042758df8c96ee370dc5f9ef8a0c871ca0bbb3c1c90c0fdd14382fc6",
+      "path": "files/db006f72057dbf3d.mid",
+      "sha256": "db006f72057dbf3d511fe5b4975b0227239c79089c383fe11983bd5954d9dc6b",
       "bytes": 3596
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p06",
       "dataset": "vienna",
-      "path": "files/90814afce72fee38.mid",
-      "sha256": "90814afce72fee38132690dfe7c6438d85ce69e59c5b7faab91d137baaa29876",
-      "bytes": 3554
+      "path": "files/01719a6dfb2de79f.mid",
+      "sha256": "01719a6dfb2de79fa89fbe9167471b97ea732fa81496e062b7bdbfb090c088c0",
+      "bytes": 3564
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p07",
       "dataset": "vienna",
-      "path": "files/fa63c93ac30544d1.mid",
-      "sha256": "fa63c93ac30544d13c29ce211ba643cd99faaed805e0ee9db1314442e7436548",
-      "bytes": 3550
+      "path": "files/0f95f5fa4954e870.mid",
+      "sha256": "0f95f5fa4954e870ba531ea23dcf110ab9154af245abf82a65a949de9c9f763f",
+      "bytes": 3591
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p08",
       "dataset": "vienna",
-      "path": "files/0abecbcee5086baa.mid",
-      "sha256": "0abecbcee5086baa47582755c3e164c32680da241363a366091e5927994906b7",
-      "bytes": 3571
+      "path": "files/4b8f21ba68b206bc.mid",
+      "sha256": "4b8f21ba68b206bcfdd9746d35ea6de12dd9cdabb0fd644d0e6ae48aee20b778",
+      "bytes": 3624
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p09",
       "dataset": "vienna",
-      "path": "files/9dbe75aa72d35df9.mid",
-      "sha256": "9dbe75aa72d35df93dd28fefa0b228c49f3db8028c6c79f8099c6d5c2f94140e",
-      "bytes": 3594
+      "path": "files/65348816abf855d2.mid",
+      "sha256": "65348816abf855d29df0ac250f9204241e8ad95c46e7d3bb33abb6cc56f65e97",
+      "bytes": 3604
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p10",
       "dataset": "vienna",
-      "path": "files/5866d66ffbd18b0d.mid",
-      "sha256": "5866d66ffbd18b0df37d3450bf4f129aff7d84f6729ae1cdbb2dc8437e4ca6d7",
-      "bytes": 3612
+      "path": "files/f40b6c40aa891e27.mid",
+      "sha256": "f40b6c40aa891e274f55b270e21629c7fff573ce6d28476165bc1da824c8c337",
+      "bytes": 3638
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p11",
       "dataset": "vienna",
-      "path": "files/c7d785654ff59601.mid",
-      "sha256": "c7d785654ff596013e1ff0fc1e3c00bf92ee0332e9f63c627c957c83bcf7000b",
-      "bytes": 3626
+      "path": "files/7f994b1fe4aade84.mid",
+      "sha256": "7f994b1fe4aade8431fdf391631fe6dbbd1cde6592fc2e6c94ba53611a0753dd",
+      "bytes": 3624
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p12",
       "dataset": "vienna",
-      "path": "files/3682c94a94788e7c.mid",
-      "sha256": "3682c94a94788e7c3a3df04343a602c903fcae0077c31f74d3a71f9a3ee21421",
-      "bytes": 3594
+      "path": "files/1ed1a21db1143cbf.mid",
+      "sha256": "1ed1a21db1143cbf711f35839e36f9ecd4099aa89d9f8199d12783788393a4c7",
+      "bytes": 3596
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p14",
       "dataset": "vienna",
-      "path": "files/913c085248d1b273.mid",
-      "sha256": "913c085248d1b273d25475ef3294660136ba8d1e89a1c1db27d4fd85bfdf4adb",
-      "bytes": 3584
+      "path": "files/128e2680db9465a1.mid",
+      "sha256": "128e2680db9465a1c3243ba5ce0ee7547a146761c6139e55f3e268e35b9f27cd",
+      "bytes": 3604
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p15",
       "dataset": "vienna",
-      "path": "files/3b8e6c65e7e127a1.mid",
-      "sha256": "3b8e6c65e7e127a10d913a5bdae45392227c544fa4305b8cc00e8f8cdb3025ca",
-      "bytes": 3694
+      "path": "files/3b767b4d29ad1144.mid",
+      "sha256": "3b767b4d29ad1144a4b354e56c68e3d7698c737064fcb5beca847bfd6486fdbc",
+      "bytes": 3661
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p16",
       "dataset": "vienna",
-      "path": "files/310e512854407a45.mid",
-      "sha256": "310e512854407a4598cfed2ba9c97e0a0998b300c13d564958b66b3cbdcbdff7",
-      "bytes": 3608
+      "path": "files/fb48e86e47821e73.mid",
+      "sha256": "fb48e86e47821e734d975e9ae6adfa184d57d372eec536412cabb7036adc015d",
+      "bytes": 3645
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p17",
       "dataset": "vienna",
-      "path": "files/71a0996e3ad5504e.mid",
-      "sha256": "71a0996e3ad5504e5e198363743df006941a3597754eab8a59c3183e4d7f2ce4",
-      "bytes": 3723
+      "path": "files/c88135368c8fea04.mid",
+      "sha256": "c88135368c8fea04543b992ecae8c473c87e4c6893d05b144193b591b96bf8c9",
+      "bytes": 3688
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p18",
       "dataset": "vienna",
-      "path": "files/0b874d17d289ec51.mid",
-      "sha256": "0b874d17d289ec51addf4d75bbca500e5692f9ba9ab9e1b3bae6182d90750c7a",
-      "bytes": 3572
+      "path": "files/c0b9e464b9bebb00.mid",
+      "sha256": "c0b9e464b9bebb0036eeffac6c40915c6032cca3d1f0e27f5f60b42768473e9c",
+      "bytes": 3554
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p19",
       "dataset": "vienna",
-      "path": "files/d521059f173c5330.mid",
-      "sha256": "d521059f173c5330a72ba265cd13fbf08f8e8039229f3390593ecbd2f2932e2e",
-      "bytes": 3615
+      "path": "files/ae4fd2581973f37e.mid",
+      "sha256": "ae4fd2581973f37ea0fe6281e7b0afa30b6bf6ef83c9ee053a13edb22acd3ebe",
+      "bytes": 3665
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p20",
       "dataset": "vienna",
-      "path": "files/402b8c77589bb3b1.mid",
-      "sha256": "402b8c77589bb3b136bde1f80505174f810bed8e1bad52a1ec17e2ab29c9547f",
-      "bytes": 3549
+      "path": "files/79064bb71b40b8e5.mid",
+      "sha256": "79064bb71b40b8e58c1da77efc63e384ed18136da6cf781a4473904c7271a9b1",
+      "bytes": 3535
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p21",
       "dataset": "vienna",
-      "path": "files/884bf701f753a8fe.mid",
-      "sha256": "884bf701f753a8fece87299f4ad932b8f867ffd908cf000d9fb648403ed21b1f",
-      "bytes": 3561
+      "path": "files/1a284b2f77ac2423.mid",
+      "sha256": "1a284b2f77ac24238f806f9bf5cc96581bfcd7d104d263bb62d358a6b90027d2",
+      "bytes": 3579
     },
     {
       "piece_id": "vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p22",
       "dataset": "vienna",
-      "path": "files/4acb4cfd1adf5321.mid",
-      "sha256": "4acb4cfd1adf5321d0c642ae4333b7a9248d7ba6439eacf114ecb329484e8092",
-      "bytes": 3572
+      "path": "files/7ee676b8feb30906.mid",
+      "sha256": "7ee676b8feb309069d030465660e10aeba2bda533d21f811c4a848a11f963ba3",
+      "bytes": 3553
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p01",
       "dataset": "vienna",
-      "path": "files/fea79483afef2ce8.mid",
-      "sha256": "fea79483afef2ce816f99aa60fafcd9cf51f767e0f9f4ded7962921497b4bf25",
-      "bytes": 2178
+      "path": "files/732b07e9fe68b476.mid",
+      "sha256": "732b07e9fe68b476325992b4aed3d3bbfb8d41e900918a020c9053adc591ccdc",
+      "bytes": 2164
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p02",
       "dataset": "vienna",
-      "path": "files/f16ff4bda251bf32.mid",
-      "sha256": "f16ff4bda251bf3270074fdb32d280345138bbf0a6aa433dbda679dbd051f25c",
-      "bytes": 2428
+      "path": "files/5e13a1820a3468bd.mid",
+      "sha256": "5e13a1820a3468bdd6d75de72084bc1b60deff277e796bbd05966cd0432466ca",
+      "bytes": 2390
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p03",
       "dataset": "vienna",
-      "path": "files/e658991624b84ab7.mid",
-      "sha256": "e658991624b84ab7131367ec967a6bfa65d982409fd30a130724ea61f339e21a",
-      "bytes": 2407
+      "path": "files/1f68b12aa356f9fa.mid",
+      "sha256": "1f68b12aa356f9fadda686518267f736fa0fc17ca8f6bc9d041384192d0f4611",
+      "bytes": 2427
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p04",
       "dataset": "vienna",
-      "path": "files/94f46fccfb5bea11.mid",
-      "sha256": "94f46fccfb5bea117c0ff40b0b40f2007f43464d4743e1f64285995df16505a2",
-      "bytes": 2360
+      "path": "files/d206d83e4b4d8b87.mid",
+      "sha256": "d206d83e4b4d8b87e313174a8bfd8d8b1749d86055ec7e196ede6e228e3e5058",
+      "bytes": 2342
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p05",
       "dataset": "vienna",
-      "path": "files/5f6584b488a450ca.mid",
-      "sha256": "5f6584b488a450cae86ee67a8f1042b05bca35e4d180be2c1fe43a46260da6b2",
-      "bytes": 2314
+      "path": "files/ce5564fc100f11b8.mid",
+      "sha256": "ce5564fc100f11b82415008687b3201b930e909550086158aab56abcd7fec08d",
+      "bytes": 2317
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p06",
       "dataset": "vienna",
-      "path": "files/4a9818da05cc5fca.mid",
-      "sha256": "4a9818da05cc5fca5329690331ef3c0259f1b6b254d693185ecdc59208b004a6",
-      "bytes": 2319
+      "path": "files/110a1018e2439e27.mid",
+      "sha256": "110a1018e2439e2757815b103d7e13cdebfe24fcbb83542b38cd3cff8fc14972",
+      "bytes": 2289
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p07",
       "dataset": "vienna",
-      "path": "files/dd09ec515ee6418f.mid",
-      "sha256": "dd09ec515ee6418ff13d5381780b3aba48541529e943757ce933b37a5f01e695",
-      "bytes": 2313
+      "path": "files/a58f3b8effbd2193.mid",
+      "sha256": "a58f3b8effbd2193c5331e88db89d12ff08771413f1f36b847d41cb1dbd5f83f",
+      "bytes": 2339
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p08",
       "dataset": "vienna",
-      "path": "files/e0cfba6d12e79f1a.mid",
-      "sha256": "e0cfba6d12e79f1aa7508bd56d3b8e89aad93c20597a4913fbc7926d1c047710",
+      "path": "files/26d38bd52b646634.mid",
+      "sha256": "26d38bd52b64663412ebe4e3b6144f66be1289529931b3609393e3d32a3ad8ff",
       "bytes": 2285
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p09",
       "dataset": "vienna",
-      "path": "files/1faaa9bfdae93672.mid",
-      "sha256": "1faaa9bfdae93672dc138703d029502ba58c0fcef736858edbde0e2c4d43cc4e",
-      "bytes": 2348
+      "path": "files/f20793d54f6bccd8.mid",
+      "sha256": "f20793d54f6bccd8683d8fdf515e9a363554b2a04464ec25e44ef0f92668fb6a",
+      "bytes": 2349
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p10",
       "dataset": "vienna",
-      "path": "files/0b18508b3b0d6149.mid",
-      "sha256": "0b18508b3b0d61490d8e7ff9bcad39e56202c69532a1fde5c3a38cfbe6eb4132",
-      "bytes": 2370
+      "path": "files/59c61ab9a9f7ee8b.mid",
+      "sha256": "59c61ab9a9f7ee8b5fa6ab983ceef7d62db3404e67989dc57dde65c4369688b3",
+      "bytes": 2358
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p11",
       "dataset": "vienna",
-      "path": "files/87ae1b157999141c.mid",
-      "sha256": "87ae1b157999141c6dc880f7dfae7790b29da9acdbf40c62341cb84e08595d10",
-      "bytes": 2428
+      "path": "files/dfcb68cd70c9ee58.mid",
+      "sha256": "dfcb68cd70c9ee58a362b00260a3ca6904a6ecb754c278ca391407c8eb77818e",
+      "bytes": 2407
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p13",
       "dataset": "vienna",
-      "path": "files/59c893596636f699.mid",
-      "sha256": "59c893596636f6995a8faaaf58f5a910c38232fab5f4cc8960446f8d77642c84",
-      "bytes": 2316
+      "path": "files/0e0c598ce8688658.mid",
+      "sha256": "0e0c598ce86886585dba38673fa08f3f3a5099b347351cf25cffa4e581d417f2",
+      "bytes": 2328
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p14",
       "dataset": "vienna",
-      "path": "files/bd51d28024c9bad9.mid",
-      "sha256": "bd51d28024c9bad926e02a33b56de065b3dcbdbaf585fae657da5c14acf62866",
-      "bytes": 2157
+      "path": "files/14d063f3352da1ad.mid",
+      "sha256": "14d063f3352da1ad1ad98a3b39fc4b07ffa993d7920f6e100d0b82dd6bc36e94",
+      "bytes": 2152
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p15",
       "dataset": "vienna",
-      "path": "files/b87c9c8e077fc012.mid",
-      "sha256": "b87c9c8e077fc012e651b2f8edf245cbe230723fa11e24924b983a08f883f362",
-      "bytes": 2396
+      "path": "files/12259384db554bd6.mid",
+      "sha256": "12259384db554bd6eea405156844ad06f249215103c9c4e76af013446dd4b7cf",
+      "bytes": 2443
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p16",
       "dataset": "vienna",
-      "path": "files/4c76987496b5755f.mid",
-      "sha256": "4c76987496b5755fb343d5f16e3682b0f692a07c650c3ff75d4cef6d1e2c78cf",
-      "bytes": 2373
+      "path": "files/41ff67a32666d258.mid",
+      "sha256": "41ff67a32666d258ba49b8a03bde64cfb1313a9b7ac25882f1c009042656361c",
+      "bytes": 2372
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p17",
       "dataset": "vienna",
-      "path": "files/9185a1eab8f3e091.mid",
-      "sha256": "9185a1eab8f3e09118a9865f14955978cfd905be2a1978b49479cf66bc924c5c",
-      "bytes": 2430
+      "path": "files/95f035dd948e0d83.mid",
+      "sha256": "95f035dd948e0d83bd736f1c2a644aa9c3c2e9e32e7f46379c29b25110136f21",
+      "bytes": 2410
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p18",
       "dataset": "vienna",
-      "path": "files/f181dcf7ef609927.mid",
-      "sha256": "f181dcf7ef609927410788e31f9d78d5a410247f48b9e87e06fba2e60718dd07",
-      "bytes": 2308
+      "path": "files/c893a23cbf5b2bdb.mid",
+      "sha256": "c893a23cbf5b2bdb07ccd9bfab9be988c39fdc2efddbd4d36764a9d439da2259",
+      "bytes": 2282
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p19",
       "dataset": "vienna",
-      "path": "files/bd9c9d60397937de.mid",
-      "sha256": "bd9c9d60397937decf330167a51dd1c4048d06fbd42fab4905a6e8182845ec00",
-      "bytes": 2344
+      "path": "files/5ed8b39836cdd376.mid",
+      "sha256": "5ed8b39836cdd376bc1d7c777fdbf84335c830a545e3d6f001bca3708ba96032",
+      "bytes": 2366
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p20",
       "dataset": "vienna",
-      "path": "files/c278d49a55359d6b.mid",
-      "sha256": "c278d49a55359d6bfef02d4286c5695129a374502898b3a722823eade4f1a91c",
-      "bytes": 2267
+      "path": "files/2a354e42fdfe1082.mid",
+      "sha256": "2a354e42fdfe1082181e10222f9728ec80ed9461ad42d12465401e8f12c58040",
+      "bytes": 2279
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p21",
       "dataset": "vienna",
-      "path": "files/e1cdf9c108caa04a.mid",
-      "sha256": "e1cdf9c108caa04af80e145d2ab1fe7981c242ff684fe36b8df3623b9f3fb13d",
-      "bytes": 2267
+      "path": "files/d710805514bcc903.mid",
+      "sha256": "d710805514bcc90325cc75140367f5feff34c44c6fdc4cc54a2c01a4deda42d7",
+      "bytes": 2311
     },
     {
       "piece_id": "vienna/Schubert_D783_no15/Schubert_D783_no15_p22",
       "dataset": "vienna",
-      "path": "files/a06990f838710cd0.mid",
-      "sha256": "a06990f838710cd075a2375103542059b2806f4fbf30518a1b60b51a90bf2a99",
-      "bytes": 2355
+      "path": "files/9b219cb74ad03002.mid",
+      "sha256": "9b219cb74ad030029d51751798f401583e9f91f4eefc6f0a81f0b73c95ac6444",
+      "bytes": 2368
     }
   ]
 }
